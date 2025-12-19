@@ -1,0 +1,34 @@
+
+
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/vinaydb
+        </property>
+
+        <property name="hibernate.connection.username">
+            root
+        </property>
+
+        <property name="hibernate.connection.password">
+            vini@6360
+        </property>
+
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <property name="hibernate.show_sql">
+            true
+        </property>
+        <mapping class="com.example.onetomany.entity.Department"/>
+<mapping class="com.example.onetomany.entity.Employee"/>
+        
+
+    </session-factory>
+</hibernate-configuration>
